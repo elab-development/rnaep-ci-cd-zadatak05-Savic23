@@ -6,13 +6,10 @@ on:
       - '**'
 
 jobs:
-
   test:
-
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Checkout code
         uses: actions/checkout@v3
 
@@ -26,11 +23,5 @@ jobs:
           pip install -r payment/requirements.txt
           pip install pytest
 
-      - name: Run unit tests
-        run: pytest
-
-      - name: Run integration tests
-        run: pytest
-
-      - name: Run functional tests
+      - name: Run tests
         run: pytest
